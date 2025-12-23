@@ -153,6 +153,10 @@ function MainApp({ currentUser, onLogout }) {
             onEdit={handleEditClick}
             onDelete={deleteHabit}
             onTogglePause={toggleHabitStatus}
+            onAddHabit={() => {
+              setEditingHabit(null);
+              setShowHabitForm(true);
+            }}
             categories={categories}
           />
         );
